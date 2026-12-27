@@ -3,15 +3,14 @@ import Header from './components/Header.jsx'
 import Main from './components/Main.jsx'
 import Footer from './components/Footer.jsx'
 
-function App() {
-
+export default function App() {
   return (
-    <>
+    <div className="portfolio-shell">
       <Header />
-      <Main />
-      <Footer />
-    </>
+      <div className="portfolio-column">
+        <Main />
+        <Footer />
+      </div>
+    </div>
   )
 }
-
-export default App
