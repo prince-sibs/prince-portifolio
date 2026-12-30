@@ -1,5 +1,5 @@
 import { createElement } from 'react'
-import { Code2, Smartphone, Palette, MessageCircle, Image, Search } from 'lucide-react'
+import { Code2, Smartphone, Palette, MessageCircle, Image, Search, BrainCircuit, Gamepad2 } from 'lucide-react'
 
 const services = [
   {
@@ -38,6 +38,18 @@ const services = [
     tags: ['Search visibility', 'On-page SEO'],
     Icon: Search,
   },
+  {
+    title: 'Machine Learning',
+    detail: 'Experimental projects exploring intelligent systems and data-driven applications.',
+    tags: ['Experimental', 'Data models', 'AI systems'],
+    Icon: BrainCircuit,
+  },
+  {
+    title: 'Game Development',
+    detail: 'Experimental games and interactive experiences built with a focus on gameplay and player engagement.',
+    tags: ['Experimental', 'Gameplay', 'Interactive experiences'],
+    Icon: Gamepad2,
+  },
 ]
 
 export default function Services() {
@@ -60,7 +72,7 @@ export default function Services() {
           </article>
         ))}
       </div>
-      <p className="services-contact">Interested in discussing a project? <a className="inline-link" href="https://contact.prince.zone.id" target="_blank" rel="noopener noreferrer">Get in touch</a> for a personalized quote.</p>
+      <p className="services-contact">Interested in discussing a project? <a className="inline-link" href="mailto:contact@princetha.dev">Get in touch</a> for a personalized quote.</p>
     </section>
   )
 }
